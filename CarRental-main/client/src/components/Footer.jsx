@@ -76,8 +76,8 @@ const Footer = () => {
                         <ul className='mt-3 flex flex-col gap-1.5'>
                             <li>NIT Agartala</li>
                             <li><a href="#">Agartala, Tripura, India</a></li>
-                            <li>+918651259833</li>
-                            <li>utsavkumar8651@gmail.com</li>
+                            <li>+916202081154</li>
+                            <li>ayushraj11655@gmail.com</li>
                         </ul>
                     </div>
                 </motion.div>
